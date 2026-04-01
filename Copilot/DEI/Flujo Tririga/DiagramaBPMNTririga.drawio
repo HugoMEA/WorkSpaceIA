@@ -1,0 +1,148 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Proceso de Apertura de Tiendas - Tririga" id="bpmnTririga1">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Pool -->
+        <mxCell id="2" value="Proceso de Apertura de Tiendas" style="swimlane;html=1;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=1;startSize=20;horizontalStack=0;whiteSpace=wrap;fontFamily=Helvetica;fontSize=12;fillColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="2400" height="700" as="geometry" />
+        </mxCell>
+        <!-- Lane Tririga -->
+        <mxCell id="3" value="Tririga" style="swimlane;html=1;startSize=20;horizontal=0;fontFamily=Helvetica;fontSize=12;fillColor=#ffffff;" vertex="1" parent="2">
+          <mxGeometry y="20" width="2200" height="650" as="geometry" />
+        </mxCell>
+        <!-- 1. Crear un plan de transacciones -->
+        <mxCell id="4" value="1. Crear un plan de transacciones" style="rounded=1;whiteSpace=wrap;html=1;shape=mxgraph.bpmn.task;rectStyle=rounded;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="100" y="100" width="260" height="60" as="geometry" />
+        </mxCell>
+        <!-- Gateway: ¿2. Aprobado? -->
+        <mxCell id="5" value="¿2. Aprobado?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="400" y="110" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e4-5" edge="1" parent="3" source="4" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- NO → Fin -->
+        <mxCell id="6" value="Fin" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="600" y="60" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e5-6" edge="1" parent="3" source="5" target="6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="80" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Sí → Crear solicitud de financiación -->
+        <mxCell id="7" value="Crear solicitud de financiación" style="rounded=1;whiteSpace=wrap;html=1;shape=mxgraph.bpmn.task;rectStyle=rounded;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="600" y="160" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e5-7" edge="1" parent="3" source="5" target="7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="430" y="180" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Gateway: ¿Se completa segunda evaluación? -->
+        <mxCell id="8" value="¿Se completa segunda evaluación?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="900" y="170" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e7-8" edge="1" parent="3" source="7" target="8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- NO → continuar trabajando en Plan de Transacción y Solicitud de Financiación -->
+        <mxCell id="9" value="continuar trabajando en Plan de Transacción y Solicitud de Financiación" style="rounded=1;whiteSpace=wrap;html=1;shape=mxgraph.bpmn.task;rectStyle=rounded;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="1100" y="100" width="340" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e8-9" edge="1" parent="3" source="8" target="9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="120" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" value="Fin" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="1500" y="100" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e9-10" edge="1" parent="3" source="9" target="10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Sí → Envíar Plan de Transacción -->
+        <mxCell id="11" value="Envíar Plan de Transacción" style="rounded=1;whiteSpace=wrap;html=1;shape=mxgraph.bpmn.task;rectStyle=rounded;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="1100" y="200" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e8-11" edge="1" parent="3" source="8" target="11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="230" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Gateway: ¿Aprobado? (Plan de Transacción) -->
+        <mxCell id="12" value="¿Aprobado? (Plan de Transacción)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="1400" y="200" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e11-12" edge="1" parent="3" source="11" target="12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- SI → Crear Proyecto inmobiliario -->
+        <mxCell id="13" value="Crear Proyecto inmobiliario" style="rounded=1;whiteSpace=wrap;html=1;shape=mxgraph.bpmn.task;rectStyle=rounded;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="1500" y="180" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e12-13" edge="1" parent="3" source="12" target="13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Crear una ubicación monirista -->
+        <mxCell id="14" value="Crear una ubicación monirista" style="rounded=1;whiteSpace=wrap;html=1;shape=mxgraph.bpmn.task;rectStyle=rounded;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="1750" y="180" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e13-14" edge="1" parent="3" source="13" target="14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="Fin" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="2000" y="180" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e14-15" edge="1" parent="3" source="14" target="15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- NO → Fin (Plan de Transacción) -->
+        <mxCell id="16" value="Fin" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="1500" y="260" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e12-16" edge="1" parent="3" source="12" target="16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- Sí → Envíar Solicitud de Financiación -->
+        <mxCell id="17" value="Envíar Solicitud de Financiación" style="rounded=1;whiteSpace=wrap;html=1;shape=mxgraph.bpmn.task;rectStyle=rounded;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="1100" y="320" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e8-17" edge="1" parent="3" source="8" target="17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="350" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <!-- Gateway: ¿Aprobado? (Financiación) -->
+        <mxCell id="18" value="¿Aprobado? (Financiación)" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="1400" y="320" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e17-18" edge="1" parent="3" source="17" target="18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- SI → Crear Proyecto de capital -->
+        <mxCell id="19" value="Crear Proyecto de capital" style="rounded=1;whiteSpace=wrap;html=1;shape=mxgraph.bpmn.task;rectStyle=rounded;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="1500" y="320" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e18-19" edge="1" parent="3" source="18" target="19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="Fin" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="1750" y="320" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e19-20" edge="1" parent="3" source="19" target="20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <!-- NO → Fin (Financiación) -->
+        <mxCell id="21" value="Fin" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;fontFamily=Helvetica;" vertex="1" parent="3">
+          <mxGeometry x="1500" y="400" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e18-21" edge="1" parent="3" source="18" target="21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,4 @@
+1. Usa la guía de estilo definida en Guia_Estilo_Apertura_Tiendas.md.
+2. Aplica colores, fuentes y formas exactamente como se describen.
+3. Genera el diagrama BPMN en formato drawio para la representación en formato markdow contenido en el archivo BPMNProcore_Outbound_Pasos.md
+4. Agrega los conectores entre tareas, gateways y fin.

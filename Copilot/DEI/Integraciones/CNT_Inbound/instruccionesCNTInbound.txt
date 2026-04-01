@@ -1,0 +1,10 @@
+1. Genera un diagrama BPMN en formato drawio para la representación en formato markdow contenido en el archivo DiagramaBMMNCNT.md y utiliza el archivo estilos.md como guía visual aplicando los estilos al diagrama BPMN
+2. Cambia la orientación del pool y lanes a horizontal y coloca las tareas en el lane que le corresponde
+3. Muestra la representación del diagrama BPMN contenido en el archivo DEI_DiagramaBPMNCNT.drawio formato Markdown puro usando la siguiente sintaxis: usando indentación, flechas y gateways para mostrar el flujo de actividades y decisiones.
+
+##
+
+1. Usa la guía de estilo definida en Guia_Estilo_Apertura_Tiendas.md.
+2. Aplica colores, fuentes y formas exactamente como se describen.
+3. Genera el diagrama BPMN en formato drawio para la representación en formato markdow contenido en el archivo DiagramaBMMNCNT.md
+4. Agrega los conectores entre tareas, gateways y fin.

@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net" version="29.6.4">
+  <diagram name="Apertura de Tiendas Procore Outbound">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Pool -->
+        <mxCell id="pool1" value="Proceso de Apertura de Tiendas" style="swimlane;html=1;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;horizontal=0;startSize=20;horizontalStack=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="1600" height="470" as="geometry" />
+        </mxCell>
+        <!-- Lane Tririga -->
+        <mxCell id="lane_tririga" value="Tririga" style="swimlane;html=1;startSize=20;horizontal=0;" vertex="1" parent="pool1">
+          <mxGeometry x="20" width="1580" height="290" as="geometry" />
+        </mxCell>
+        <!-- Lane Procore -->
+        <mxCell id="lane_procore" value="Procore" style="swimlane;html=1;startSize=20;horizontal=0;" vertex="1" parent="pool1">
+          <mxGeometry x="20" y="290" width="1580" height="180" as="geometry" />
+        </mxCell>
+        <!-- Tririga: Inicio 1 -->
+        <mxCell id="t_inicio1" value="Inicio" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="35" y="40" width="40" height="40" as="geometry" />
+        </mxCell>
+        <!-- Tririga: 1 -->
+        <mxCell id="t1" value="1. Activar un job programado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="155" y="40" width="180" height="40" as="geometry" />
+        </mxCell>
+        <!-- Tririga: 2 -->
+        <mxCell id="t2" value="2. Ejecutar proceso de integración" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="365" y="40" width="180" height="40" as="geometry" />
+        </mxCell>
+        <!-- Tririga: 3 -->
+        <mxCell id="t3" value="3. Procesar cada proyecto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="585" y="40" width="180" height="40" as="geometry" />
+        </mxCell>
+        <!-- Tririga: Gateway 4 -->
+        <mxCell id="tg4" value="¿Éxito en la integración?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="815" y="30" width="60" height="60" as="geometry" />
+        </mxCell>
+        <!-- Tririga: 5 -->
+        <mxCell id="t5" value="5. Enviar notificación de éxito" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="915" y="40" width="180" height="40" as="geometry" />
+        </mxCell>
+        <!-- Tririga: 6 -->
+        <mxCell id="t6" value="6. Enviar notificación de fallo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="915" y="100" width="180" height="40" as="geometry" />
+        </mxCell>
+        <!-- Tririga: Fin 1 -->
+        <mxCell id="tfin1" value="Fin" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="1150" y="100" width="40" height="40" as="geometry" />
+        </mxCell>
+        <!-- Tririga: Inicio 2 -->
+        <mxCell id="t_inicio2" value="Inicio" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="35" y="120" width="40" height="40" as="geometry" />
+        </mxCell>
+        <!-- Tririga: 7 -->
+        <mxCell id="t7" value="7. Crear nuevo Proyecto Capital" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="155" y="120" width="180" height="40" as="geometry" />
+        </mxCell>
+        <!-- Tririga: Fin 2 -->
+        <mxCell id="tfin2" value="Fin" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="365" y="120" width="40" height="40" as="geometry" />
+        </mxCell>
+        <!-- Tririga: Inicio 3 -->
+        <mxCell id="t_inicio3" value="Inicio" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#36393d;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="35" y="200" width="40" height="40" as="geometry" />
+        </mxCell>
+        <!-- Tririga: 8 -->
+        <mxCell id="t8" value="8. Actualizar Proyecto Capital" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="155" y="200" width="180" height="40" as="geometry" />
+        </mxCell>
+        <!-- Tririga: Fin 3 -->
+        <mxCell id="tfin3" value="Fin" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_tririga">
+          <mxGeometry x="365" y="200" width="40" height="40" as="geometry" />
+        </mxCell>
+        <!-- Procore: Gateway 9 -->
+        <mxCell id="pg9" value="¿Es nuevo el Proyecto?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_procore">
+          <mxGeometry x="35" y="60" width="60" height="60" as="geometry" />
+        </mxCell>
+        <!-- Procore: 10 -->
+        <mxCell id="p10" value="10. Crear Proyecto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_procore">
+          <mxGeometry x="155" y="40" width="180" height="40" as="geometry" />
+        </mxCell>
+        <!-- Procore: 11 -->
+        <mxCell id="p11" value="11. Actualizar Proyecto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#76608a;strokeColor=#432D57;fontColor=#ffffff;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_procore">
+          <mxGeometry x="155" y="120" width="180" height="40" as="geometry" />
+        </mxCell>
+        <!-- Procore: Fin 4 -->
+        <mxCell id="pfin1" value="Fin" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_procore">
+          <mxGeometry x="365" y="40" width="40" height="40" as="geometry" />
+        </mxCell>
+        <!-- Procore: Fin 5 -->
+        <mxCell id="pfin2" value="Fin" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;gradientColor=#b3b3b3;strokeColor=#666666;fontFamily=Helvetica;fontSize=12;" vertex="1" parent="lane_procore">
+          <mxGeometry x="365" y="120" width="40" height="40" as="geometry" />
+        </mxCell>
+        <!-- Conectores Tririga -->
+        <mxCell id="e1" value="flow" edge="1" source="t_inicio1" target="t1" parent="lane_tririga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="e2" value="flow" edge="1" source="t1" target="t2" parent="lane_tririga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="e3" value="flow" edge="1" source="t2" target="t3" parent="lane_tririga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="e4" value="flow" edge="1" source="t3" target="tg4" parent="lane_tririga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="e5" value="flow" edge="1" source="tg4" target="t5" parent="lane_tririga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="e6" value="flow" edge="1" source="tg4" target="t6" parent="lane_tririga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="e7" value="flow" edge="1" source="t6" target="tfin1" parent="lane_tririga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="e8" value="flow" edge="1" source="t_inicio2" target="t7" parent="lane_tririga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="e9" value="flow" edge="1" source="t7" target="tfin2" parent="lane_tririga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="e10" value="flow" edge="1" source="t_inicio3" target="t8" parent="lane_tririga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="e11" value="flow" edge="1" source="t8" target="tfin3" parent="lane_tririga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <!-- Conectores Procore -->
+        <mxCell id="pe1" value="flow" edge="1" source="pg9" target="p10" parent="lane_procore" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="pe2" value="flow" edge="1" source="pg9" target="p11" parent="lane_procore" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="pe3" value="flow" edge="1" source="p10" target="pfin1" parent="lane_procore" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+        <mxCell id="pe4" value="flow" edge="1" source="p11" target="pfin2" parent="lane_procore" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

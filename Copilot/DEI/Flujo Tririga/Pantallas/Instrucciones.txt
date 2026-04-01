@@ -1,0 +1,8 @@
+1. Mostrar los metadatos de los campos extraídos del archivo PDF "Solicitud de financiación.pdf" organizados en formato JSON:
+2. Mostrar los metadatos de los campos extraídos del archivo PDF "Ubicación de Punto Potencial.pdf" organizados en formato JSON:
+3. Completar la información del json con las siguientes secciones: 
+Plan de transacción,
+Identificacion Del Punto,
+Dirección,
+Detalles,
+Units,

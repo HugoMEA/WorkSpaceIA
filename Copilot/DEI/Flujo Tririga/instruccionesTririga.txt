@@ -1,0 +1,4 @@
+1. Genera un diagrama BPMN en formato drawio para la representación en formato markdow contenido en el archivo DiagramaBPMNTririga.md y utiliza el archivo estilos.md como guía visual aplicando los estilos al diagrama BPMN
+2. Aumenta el ancho del lane de Tririga para cubrir la última tarea de "Crear una ubicación monirista"
+3. Aumenta el ancho del Pool: Proceso de Apertura de Tiendas para cubrir la última tarea de "Crear una ubicación monirista"
+

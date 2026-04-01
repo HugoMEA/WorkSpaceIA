@@ -1,0 +1,5 @@
+1. Genera un diagrama BPMN en formato drawio para la representación en formato markdow contenido en el archivo DiagramaBPMN.md 
+2. Muestra la representación del diagrama BPMN contenido en el archivo DiagramaBPMN.drawio formato Markdown puro usando la siguiente sintaxis: usando indentación, flechas y gateways para mostrar el flujo de actividades y decisiones.
+3. Utiliza el archivo estilos.md como guía visual y aplica los estilos al diagrama BPMN contenido en DiagramaBPMN.drawio 
+
+4. Genera nuevamente el diagrama en formato drawio para la representación en markdow contenido en el archivo DiagramaBPMN.md y utiliza el archivo estilos.md como guía visual aplicando los estilos al diagrama BPMN

@@ -1,0 +1,2 @@
+1. Genera un diagrama BPMN en formato drawio para la representación en formato markdow contenido en el archivo DiagramaBPMNProcore.md y utiliza el archivo estilos.md como guía visual aplicando los estilos al diagrama BPMN
+2. El pool tiene que ser orientación vertical y los lanes en orientación horizontal
